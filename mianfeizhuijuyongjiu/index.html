@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费追剧永久免费app_无广告追剧软件_高清追剧大全</title>
+<meta name="description" content="免费追剧永久免费app聚合高清影视资源，覆盖热播剧、动漫、综艺与电影，支持多端投屏、离线缓存与倍速播放，带来清爽无干扰的追剧体验。">
+<meta name="keywords" content="免费追剧永久免费app,无广告追剧,高清追剧,追剧软件,影视app">
+<meta property="og:title" content="免费追剧永久免费app_无广告追剧软件_高清追剧大全">
+<meta property="og:description" content="免费追剧永久免费app聚合高清影视资源，支持多端投屏、离线缓存与倍速播放。">
+<link rel="canonical" href="https://www.zhuiju-app.example/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#16202e;
+  --ink-soft:#3f4f66;
+  --muted:#6f8098;
+  --brand:#2047d6;
+  --brand-dark:#152f96;
+  --accent:#f4581f;
+  --accent-soft:#ffe8dd;
+  --teal:#0f9d8f;
+  --surface:#ffffff;
+  --surface-2:#f3f6fc;
+  --line:#dde4f1;
+  --radius:18px;
+  --shadow:0 12px 34px rgba(20,35,80,.10);
+  --shadow-sm:0 4px 14px rgba(20,35,80,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--surface-2);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.65rem,4.2vw,2.6rem);letter-spacing:-.5px}
+h2{font-size:clamp(1.35rem,2.8vw,1.95rem)}
+h3{font-size:1.1rem}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.22rem;letter-spacing:-.3px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+  text-decoration:none;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo .dot{
+  width:2rem;height:2rem;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--teal));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.nav-links{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-soft);font-weight:600;font-size:.95rem;
+  transition:background .18s ease,color .18s ease,transform .18s ease;
+}
+.nav-links a:hover{background:var(--surface-2);color:var(--brand);text-decoration:none;transform:translateY(-1px)}
+.nav-links a:active{background:#e7edfc}
+.nav-toggle{
+  display:none;background:var(--surface);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .75rem;font-size:1.1rem;color:var(--ink);
+  cursor:pointer;line-height:1;
+}
+.nav-toggle:active{background:var(--surface-2)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(60rem 28rem at 80% -10%,rgba(15,157,143,.20),transparent 60%),
+    radial-gradient(50rem 26rem at 10% 0%,rgba(32,71,214,.18),transparent 60%),
+    linear-gradient(160deg,#ffffff 0%,#eef3fd 100%);
+  padding:clamp(2rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-soft);color:#a6300a;
+  padding:.3rem .8rem;border-radius:999px;font-size:.85rem;font-weight:700;
+  margin-bottom:1rem;
+}
+.hero h1{color:var(--ink)}
+.hero h1 .hl{
+  background:linear-gradient(180deg,transparent 62%,rgba(32,71,214,.22) 62%);
+  padding:0 .12em;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  text-decoration:none;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(32,71,214,.32)}
+.btn-primary:hover{background:var(--brand-dark)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);box-shadow:var(--shadow-sm)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn-accent{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(244,88,31,.28)}
+.btn-accent:hover{background:#d8480f}
+.hero-visual{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid rgba(255,255,255,.7);background:#fff;
+  transform:rotate(.6deg);transition:transform .4s ease;
+}
+.hero-visual:hover{transform:rotate(0deg) scale(1.01)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.stat{min-width:6.5rem}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+section{padding:clamp(2.4rem,6vw,4.6rem) 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head .eyebrow{color:var(--teal);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.section-head h2{margin-top:.3rem}
+.section-head p{color:var(--ink-soft);margin-bottom:0}
+
+/* Feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow-sm);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d3f0}
+.card h3{color:var(--ink);display:flex;align-items:center;gap:.5rem}
+.card p{color:var(--ink-soft);margin-bottom:0;font-size:.96rem}
+.card .ico{
+  width:2.4rem;height:2.4rem;border-radius:12px;flex:none;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e4ebff,#d8f5f0);font-size:1.15rem;
+}
+
+/* Filter + cards showcase */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;
+  margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.45rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(32,71,214,.28)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem .3rem .9rem;
+  min-width:min(260px,100%);
+}
+.search-box input{
+  border:0;outline:0;font-size:.92rem;padding:.3rem;background:transparent;color:var(--ink);width:100%;
+}
+.search-box .go{
+  border:0;background:var(--surface-2);color:var(--brand-dark);font-weight:700;
+  padding:.32rem .8rem;border-radius:999px;cursor:pointer;font-size:.86rem;
+}
+.filter-hint{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+
+.show-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.show-card{
+  background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow-sm);
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.show-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.show-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e8eefb}
+.show-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.show-card:hover .show-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(22,32,46,.82);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.18rem .55rem;border-radius:999px;letter-spacing:.02em;
+}
+.badge.hot{background:var(--accent)}
+.badge.new{background:var(--teal)}
+.show-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.show-body h3{font-size:1rem;margin:0}
+.show-meta{font-size:.82rem;color:var(--muted);margin:0}
+.show-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.2rem}
+.tag{font-size:.74rem;color:var(--brand-dark);background:#eaf0ff;padding:.12rem .5rem;border-radius:6px;font-weight:600}
+.show-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem}
+.mini-btn{
+  flex:1;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.38rem .5rem;font-size:.82rem;font-weight:700;color:var(--ink-soft);
+  cursor:pointer;transition:all .18s ease;display:flex;align-items:center;justify-content:center;gap:.28rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);background:#f7f9ff}
+.mini-btn.liked{background:var(--accent-soft);border-color:#f6b79c;color:#b03c0e}
+.mini-btn.saved{background:#e6f7f4;border-color:#a8e4dc;color:#0b6b61}
+.empty-state{
+  grid-column:1/-1;text-align:center;color:var(--muted);
+  padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:16px;background:#fff;
+}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;position:relative;box-shadow:var(--shadow-sm);
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-.7rem;left:1.2rem;
+  width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;
+  box-shadow:0 6px 14px rgba(32,71,214,.3);
+}
+.step h3{margin-top:.5rem;font-size:1rem}
+.step p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* Split content */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split-media{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.check-list li{display:flex;gap:.6rem;align-items:flex-start;color:var(--ink-soft);font-size:.96rem}
+.check-list li::before{content:"✓";color:var(--teal);font-weight:800;flex:none}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:60em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:background .18s ease;
+}
+.faq-q:hover{background:var(--surface-2)}
+.faq-q .arrow{color:var(--brand);transition:transform .25s ease;flex:none}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),#0e2a7a 55%,#0b6b61);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);
+  display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:space-between;align-items:center;
+  box-shadow:0 20px 44px rgba(16,35,110,.28);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.86);max-width:40em;margin-bottom:0}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.35)}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff}
+.cta-band .btn-accent{background:#fff;color:var(--brand-dark)}
+.cta-band .btn-accent:hover{background:#e9efff}
+
+/* Footer */
+.site-footer{background:#101a2b;color:#b9c6da;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#b9c6da;font-size:.92rem}
+.site-footer a:hover{color:#fff;text-decoration:none}
+.site-footer p{color:#8fa0b8;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#7d8ea6;
+}
+
+/* Toast + backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#16202e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:120;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;
+  border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  font-size:1.1rem;font-weight:800;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transform:translateY(.6rem);transition:all .25s ease;z-index:110;
+}
+.back-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.back-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .show-grid{grid-template-columns:repeat(3,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.98rem}
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    padding:.4rem 0 .6rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .8rem}
+  .nav-bar{flex-wrap:wrap}
+  .show-grid{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2,.steps,.split{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .cta-band{flex-direction:column;align-items:flex-start}
+  .hero-stats{gap:1.1rem}
+}
+@media (max-width:480px){
+  .show-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero{padding-top:1.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot">追</span>免费追剧永久免费app</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#features">核心亮点</a></li>
+      <li><a href="#library">热门片库</a></li>
+      <li><a href="#howto">使用指南</a></li>
+      <li><a href="#quality">体验优化</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">高清 · 清爽 · 多端同步</span>
+        <h1>免费追剧永久免费app，把好剧装进<span class="hl">每一次碎片时间</span></h1>
+        <p class="lead">免费追剧永久免费app面向剧迷打造，聚合都市、悬疑、古装、动漫与纪录等高清内容，界面干净不打断观看节奏，支持投屏大屏、离线缓存与倍速播放，让追剧这件事变得简单又省钱。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览热门片库</a>
+          <a class="btn btn-ghost" href="#howto">查看使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>12,000+</strong><span>收录剧集与影片</span></div>
+          <div class="stat"><strong>4K</strong><span>峰值清晰度支持</span></div>
+          <div class="stat"><strong>0</strong><span>观看过程中的强制弹窗</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=1200&q=70" alt="免费追剧永久免费app在多设备上播放高清剧集的观影场景" loading="eager" width="1200" height="800">
+      </figure>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Core Features</span>
+        <h2>为什么剧迷更愿意留下用这款追剧工具</h2>
+        <p>免费追剧永久免费app把"免费"与"好用"同时做进了产品底层：片库更新及时、播放链路稳定、交互路径短，打开就能找剧，找剧就能开播。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3><span class="ico">🎬</span>片库同步更新</h3>
+          <p>热播剧集在上线后第一时间进入排期，剧集分类与季数整理清晰，连载剧会按集数自动归位，无需手动翻找。</p>
+        </article>
+        <article class="card">
+          <h3><span class="ico">⚡</span>秒开播放体验</h3>
+          <p>播放器采用分段预加载策略，网络波动时自动切换清晰度档位，减少转圈等待，长剧连刷也不易卡顿。</p>
+        </article>
+        <article class="card">
+          <h3><span class="ico">📱</span>多端无缝续播</h3>
+          <p>手机、平板、电视端共享观看记录，通勤路上看到第几集，回家打开大屏可以接着往下看。</p>
+        </article>
+        <article class="card">
+          <h3><span class="ico">🔍</span>精准搜索与筛选</h3>
+          <p>支持按类型、年份、地区与热度组合筛选，输入片名或演员名即可快速定位，搜索结果即时反馈。</p>
+        </article>
+        <article class="card">
+          <h3><span class="ico">💾</span>离线缓存追剧</h3>
+          <p>旅途中或地铁里也能看，提前将剧集缓存到本地，飞行模式下依旧可以正常播放已下载的内容。</p>
+        </article>
+        <article class="card">
+          <h3><span class="ico">🛡️</span>清爽观看环境</h3>
+          <p>观看流程中不做强制打断，进度条、字幕与音轨设置集中在同一面板，操作逻辑一目了然。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Content Library</span>
+        <h2>热门片库：按类型快速找到今晚要看的那一部</h2>
+        <p>使用下方标签筛选或输入片名关键词，页面会即时响应，帮你在免费追剧永久免费app的片库里缩小范围。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按类型筛选剧集">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="都市" aria-pressed="false">都市</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-filter="古装" aria-pressed="false">古装</button>
+        <button class="chip" data-filter="动漫" aria-pressed="false">动漫</button>
+        <button class="chip" data-filter="纪录" aria-pressed="false">纪录</button>
+        <label class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索剧名，如：长街旧梦" aria-label="搜索剧集名称">
+          <button class="go" id="searchGo" type="button">筛选</button>
+        </label>
+      </div>
+      <p class="filter-hint" id="filterHint">当前显示全部片目，共 8 部。点击剧集卡片上的按钮可体验收藏与点赞。</p>
+
+      <div class="show-grid" id="showGrid">
+        <article class="show-card" data-type="都市" data-name="长街旧梦">
+          <div class="show-thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="都市剧《长街旧梦》在免费追剧永久免费app中的高清剧照" loading="lazy" width="900" height="560">
+            <span class="badge hot">热播中</span>
+          </div>
+          <div class="show-body">
+            <h3>长街旧梦</h3>
+            <p class="show-meta">都市 · 40 集 · 剧情向</p>
+            <div class="show-tags"><span class="tag">都市</span><span class="tag">高分</span></div>
+            <div class="show-actions">
+              <button class="mini-btn like-btn" type="button">👍 <span>128</span></button>
+              <button class="mini-btn save-btn" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-type="悬疑" data-name="雾港谜案">
+          <div class="show-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="悬疑剧《雾港谜案》预告画面，体现免费追剧永久免费app的高清画质" loading="lazy" width="900" height="560">
+            <span class="badge new">新上架</span>
+          </div>
+          <div class="show-body">
+            <h3>雾港谜案</h3>
+            <p class="show-meta">悬疑 · 24 集 · 罪案推理</p>
+            <div class="show-tags"><span class="tag">悬疑</span><span class="tag">推理</span></div>
+            <div class="show-actions">
+              <button class="mini-btn like-btn" type="button">👍 <span>96</span></button>
+              <button class="mini-btn save-btn" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-type="古装" data-name="云间十二时">
+          <div class="show-thumb">
+            <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=900&q=70" alt="古装剧《云间十二时》的唯美场景，可在免费追剧永久免费app观看" loading="lazy" width="900" height="560">
+            <span class="badge">完结</span>
+          </div>
+          <div class="show-body">
+            <h3>云间十二时</h3>
+            <p class="show-meta">古装 · 36 集 · 权谋爱情</p>
+            <div class="show-tags"><span class="tag">古装</span><span class="tag">全集</span></div>
+            <div class="show-actions">
+              <button class="mini-btn like-btn" type="button">👍 <span>214</span></button>
+              <button class="mini-btn save-btn" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-type="动漫" data-name="星轨少年">
+          <div class="show-thumb">
+            <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=70" alt="动漫《星轨少年》的角色群像，免费追剧永久免费app动漫专区" loading="lazy" width="900" height="560">
+            <span class="badge hot">人气</span>
+          </div>
+          <div class="show-body">
+            <h3>星轨少年</h3>
+            <p class="show-meta">动漫 · 26 话 · 热血冒险</p>
+            <div class="show-tags"><span class="tag">动漫</span><span class="tag">连载</span></div>
+            <div class="show-actions">
+              <button class="mini-btn like-btn" type="button">👍 <span>175</span></button>
+              <button class="mini-btn save-btn" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-type="纪录" data-name="山海食记">
+          <div class="show-thumb">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=70" alt="美食纪录片《山海食记》的餐桌特写，记录免费追剧永久免费app纪录片专区" loading="lazy" width="900" height="560">
+            <span class="badge new">4K</span>
+          </div>
+          <div class="show-body">
+            <h3>山海食记</h3>
+            <p class="show-meta">纪录 · 8 集 · 美食人文</p>
+            <div class="show-tags"><span class="tag">纪录</span><span class="tag">4K</span></div>
+            <div class="show-actions">
+              <button class="mini-btn like-btn" type="button">👍 <span>88</span></button>
+              <button class="mini-btn save-btn" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-type="都市" data-name="星期三的咖啡馆">
+          <div class="show-thumb">
+            <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=900&q=70" alt="都市轻喜剧《星期三的咖啡馆》场景照，来自免费追剧永久免费app" loading="lazy" width="900" height="560">
+            <span class="badge">口碑</span>
+          </div>
+          <div class="show-body">
+            <h3>星期三的咖啡馆</h3>
+            <p class="show-meta">都市 · 30 集 · 轻喜剧</p>
+            <div class="show-tags"><span class="tag">都市</span><span class="tag">治愈</span></div>
+            <div class="show-actions">
+              <button class="mini-btn like-btn" type="button">👍 <span>143</span></button>
+              <button class="mini-btn save-btn" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-type="悬疑" data-name="静室回声">
+          <div class="show-thumb">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=900&q=70" alt="悬疑片《静室回声》的夜景氛围画面，免费追剧永久免费app热播推荐" loading="lazy" width="900" height="560">
+            <span class="badge hot">热搜</span>
+          </div>
+          <div class="show-body">
+            <h3>静室回声</h3>
+            <p class="show-meta">悬疑 · 18 集 · 心理悬疑</p>
+            <div class="show-tags"><span class="tag">悬疑</span><span class="tag">短剧</span></div>
+            <div class="show-actions">
+              <button class="mini-btn like-btn" type="button">👍 <span>67</span></button>
+              <button class="mini-btn save-btn" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-type="古装" data-name="青砖记">
+          <div class="show-thumb">
+            <img src="https://images.unsplash.com/photo-1524253482453-3fed8d2fe12b?auto=format&fit=crop&w=900&q=70" alt="古装剧《青砖记》的庭院取景，免费追剧永久免费app古装剧集合" loading="lazy" width="900" height="560">
+            <span class="badge">连载</span>
+          </div>
+          <div class="show-body">
+            <h3>青砖记</h3>
+            <p class="show-meta">古装 · 32 集 · 家族群像</p>
+            <div class="show-tags"><span class="tag">古装</span><span class="tag">群像</span></div>
+            <div class="show-actions">
+              <button class="mini-btn like-btn" type="button">👍 <span>112</span></button>
+              <button class="mini-btn save-btn" type="button">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="howto">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Quick Start</span>
+        <h2>四步上手：从安装到连刷一整季</h2>
+        <p>免费追剧永久免费app的使用路径被压缩到最短，新用户几乎不需要学习成本。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选择适合的版本</h3>
+          <p>根据手机系统下载对应的安装包，安装完成后按提示完成基础权限设置即可。</p>
+        </div>
+        <div class="step">
+          <h3>设定偏好与清晰度</h3>
+          <p>首次进入可勾选常看的类型，并选择默认画质，后续片库推荐会更贴合口味。</p>
+        </div>
+        <div class="step">
+          <h3>搜索或按分类找剧</h3>
+          <p>输入片名、演员名，或从类型榜单中挑选，点开详情页查看简介与集数信息。</p>
+        </div>
+        <div class="step">
+          <h3>开播并管理观看记录</h3>
+          <p>播放中可切换字幕、倍速与投屏；退出后自动保存进度，下次打开直接续播。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quality">
+    <div class="wrap split">
+      <figure class="split-media">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=1100&q=70" alt="用户在客厅用电视大屏观看免费追剧永久免费app投屏的高清画面" loading="lazy" width="1100" height="740">
+      </figure>
+      <div>
+        <div class="section-head" style="margin-bottom:0">
+          <span class="eyebrow">Playback Quality</span>
+          <h2>把画质、字幕与流畅度都调到舒服的位置</h2>
+          <p>追剧体验的差别往往藏在细节里。免费追剧永久免费app围绕播放链路的每个环节做了针对性打磨，让长时间观看更轻松。</p>
+        </div>
+        <ul class="check-list">
+          <li>多档清晰度自由切换，弱网环境自动降档保证不断流。</li>
+          <li>支持 0.75—2.0 倍速，适合补番与复习剧情线。</li>
+          <li>字幕大小、位置可调，夜间观看不刺眼。</li>
+          <li>投屏到大屏设备后，手机可继续充当遥控器。</li>
+          <li>观看记录云端同步，换设备不用重新找进度。</li>
+          <li>缓存列表支持按剧集管理，清理空间更直观。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>今晚就从一部好剧开始</h2>
+          <p>免费追剧永久免费app持续更新片库与播放能力，把找剧、看剧、续播串成一条顺畅的路径。挑一部感兴趣的，从第一集开始。</p>
+        </div>
+        <div class="hero-actions" style="margin-top:0">
+          <a class="btn btn-accent" href="#library">回到片库</a>
+          <a class="btn btn-ghost" href="#faq">先看常见问题</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题解答</h2>
+        <p>关于片库、播放与使用方式的集中说明，点击问题即可展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">
+            <span>免费追剧永久免费app真的可以一直免费使用吗？</span>
+            <span class="arrow">＋</span>
+          </button>
+          <div class="faq-a">页面所提供的片库与播放功能面向普通剧迷开放，日常观看不需要额外付费。若未来出现会员类增值服务，也会与基础追剧功能明确区分。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>为什么某些剧集清晰度会变化？</span>
+            <span class="arrow">＋</span>
+          </button>
+          <div class="faq-a">播放器会根据当前网络状况自动选择合适档位，网络稳定时会切回更高清晰度；你也可以在播放设置中手动锁定画质。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>观看记录会丢失吗？</span>
+            <span class="arrow">＋</span>
+          </button>
+          <div class="faq-a">登录同一账号后，观看记录与收藏列表会同步到云端。未登录状态下记录保存在本地设备，更换设备前建议先完成同步。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>可以缓存后离线观看吗？</span>
+            <span class="arrow">＋</span>
+          </button>
+          <div class="faq-a">支持将剧集缓存至本地，在无网络或飞行模式下播放已下载内容。建议在连接 Wi-Fi 时完成缓存以节省流量。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>搜索不到想看的剧怎么办？</span>
+            <span class="arrow">＋</span>
+          </button>
+          <div class="faq-a">可以尝试输入片名中的关键词、演员姓名，或更换筛选类型后重新检索。片库会持续补充内容，稍后再查找也有机会出现。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>免费追剧永久免费app</h3>
+        <p>面向剧迷的高清追剧工具，聚合热播剧、动漫、综艺与纪录片，支持多端同步、投屏与离线缓存，让追剧回到内容本身。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#features">核心亮点</a></li>
+          <li><a href="#library">热门片库</a></li>
+          <li><a href="#howto">使用指南</a></li>
+          <li><a href="#quality">体验优化</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#library">都市剧集</a></li>
+          <li><a href="#library">悬疑推理</a></li>
+          <li><a href="#library">古装群像</a></li>
+          <li><a href="#library">纪录人文</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与说明</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#howto">安装指引</a></li>
+          <li><a href="#quality">播放设置</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 免费追剧永久免费app · 高清追剧体验</span>
+      <span>内容仅作演示，片目信息以实际页面为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 类型筛选 + 搜索联动 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.show-card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchGo = document.getElementById('searchGo');
+  var hint = document.getElementById('filterHint');
+  var currentType = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var matchType = (currentType === 'all') || (type === currentType);
+      var matchKw = !kw || name.indexOf(kw) > -1;
+      var ok = matchType && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    var empty = document.getElementById('emptyState');
+    if(visible === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty-state';
+        empty.id = 'emptyState';
+        empty.textContent = '没有找到匹配的剧集，试试更换关键词或选择其他类型。';
+        document.getElementById('showGrid').appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+    hint.textContent = '当前筛选结果：' + visible + ' 部' + (kw ? '（关键词：' + kw + '）' : '') + '。点击卡片下方按钮可点赞或收藏。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentType = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchGo.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词更新片库结果');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ applyFilter(); showToast('已按关键词更新片库结果'); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var num = parseInt(span.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = num - 1;
+        showToast('已取消点赞');
+      } else {
+        btn.classList.add('liked');
+        span.textContent = num + 1;
+        showToast('点赞成功，感谢你的推荐');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.innerHTML = '🔖 收藏';
+        showToast('已从收藏列表移除');
+      } else {
+        btn.classList.add('saved');
+        btn.innerHTML = '✅ 已收藏';
+        showToast('已加入收藏，稍后可在收藏列表查看');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"免费追剧永久免费app",
+  "alternateName":"免费追剧永久免费app_无广告追剧软件_高清追剧大全",
+  "url":"https://www.zhuiju-app.example/",
+  "description":"免费追剧永久免费app聚合高清影视资源，覆盖热播剧、动漫、综艺与电影，支持多端投屏、离线缓存与倍速播放。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"免费追剧永久免费app"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.zhuiju-app.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
